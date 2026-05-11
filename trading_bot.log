@@ -1,0 +1,8 @@
+2026-05-11 08:34:11,435 - INFO - Attempting MARKET BUY order for BTCUSDT
+2026-05-11 08:34:11,999 - ERROR - Order Failed: Binance API Error: API-key format invalid.
+2026-05-11 08:54:42,127 - INFO - Attempting MARKET BUY order for BTCUSDT
+2026-05-11 08:54:42,616 - INFO - Order Success! ID: 13128281844 | Status: NEW | AvgPrice: 0.00
+2026-05-11 09:37:48,510 - INFO - Attempting MARKET BUY order for BTCUSDT
+2026-05-11 09:37:49,184 - INFO - Order Success! ID: 13128377152 | Status: NEW | AvgPrice: 0.00
+2026-05-11 09:38:11,022 - INFO - Attempting LIMIT SELL order for BTCUSDT
+2026-05-11 09:38:11,964 - INFO - Order Success! ID: 13128377901 | Status: NEW | AvgPrice: 0.00
